@@ -5,17 +5,68 @@ body {
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 20px;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+/* use a descendent selector, as opposed to chained selector 
+because chained selector needs that div class to have both 
+header and left-links but that is not the case in this example,
+the class names are nested. */
+.header .left-links{
+  display: flex;
+  margin: 10px;
+  margin-left: -10px;
+  flex-direction: row;
+}
+
+.header .right-links{
+  display: flex;
+  margin: 10px;
+  flex-direction: row;
+}
+
+
+ul {
+  list-style: none;
+}
+
+li {
+  padding: 10px;
 }
 
 img {
   width: 600px;
 }
 
+a {
+  text-decoration: none;
+  color: gray;
+}
+
+.content {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
 button {
   font-family: Roboto, sans-serif;
   border: none;
   border-radius: 8px;
   background: #eee;
+  padding: 7px;
+  border: 3px solid white
 }
 
 input {
@@ -23,4 +74,23 @@ input {
   border-radius: 16px;
   padding: 8px 24px;
   width: 400px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.footer {
+  margin-top: 180px;
+  display: flex;
+  justify-content: space-between;
+  background-color: lightgray;
+}
+
+.footer .left-links {
+  display: flex;
+
+}
+
+.footer .right-links {
+  display: flex;
+   margin-right: 10px;
 }
